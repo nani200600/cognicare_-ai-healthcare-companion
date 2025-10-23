@@ -1,0 +1,5 @@
+{
+  "name": "CogniCare: AI Healthcare Companion",
+  "description": "CogniCare is a smart healthcare application that simplifies doctor-patient interactions. It allows users to book appointments, check medicines, get AI-based symptom analysis, and manage medical records. The app also includes medicine reminders and real-time updates, making it a complete digital healthcare companion.",
+  "requestFramePermissions": []
+}
